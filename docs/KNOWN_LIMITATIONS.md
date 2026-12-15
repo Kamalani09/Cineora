@@ -1,0 +1,10 @@
+# Known limitations
+
+- Listings, illustrations, reviews and payments are fictional. The artwork uses an original shared SVG illustration system. Titles don't have trailers. The popular and recommended shelves use sales and ratings, so they can overlap.
+- The editor uses one central aisle, rectangular seating and four price bands. It lacks arbitrary blocked seats and an interactive seat designer. Changing a screen affects future snapshots. The show editor lists the first 50 choices per resource.
+- The local seed generates seven days. After the schedule ages, stop the app and rerun the seed. Use a fresh local database for a clean assessment. The seed is intended for fixtures and should run before manual edits.
+- Search filters offer the seeded choices. Arbitrary additional genres and languages created by administrators aren't automatically added to the filter menus. The admin interface uses expandable JSON for some record details. Verification accepts a pasted QR reference. It doesn't scan cameras or record admission.
+- A seat map polls every six seconds. A customer can see a stale available seat until the next poll. The database decides every hold. Unpaid holds are released on failure or expiry. Ticket downloads use a separate PDF generator with an embedded Latin font. Non-Latin titles may need the browser print option.
+- Login, quotas, cache and session management are designed for a single process. Refresh rejects stale secrets without revoking a newer rotated secret. A lost rotation response may require signing in again. Session activity is updated on login and refresh. No email verification, password recovery or MFA.
+- Admin edits and past sales can coexist. Archive or deactivation stops new holds, while existing holds may finish. Revenue charts attribute net sales to booking date. The demo has no financial reconciliation, taxes, gateway or webhook handling.
+- No external deployment, cloud CI run, load test, formal accessibility audit, or penetration test was performed. See TEST_REPORT.md for exact local coverage.
