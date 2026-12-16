@@ -1,5 +1,5 @@
 # CINEORA
-
+live : https://cineora-qheb.onrender.com/
 **Your next big-screen experience starts here.**
 
 A full-stack cinema booking and theatre management demonstration for the Frigga Cloud Labs internship assessment. All titles, venues, schedules and payments are illustrative. No payment credentials are collected.
