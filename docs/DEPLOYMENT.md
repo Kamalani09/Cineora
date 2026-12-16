@@ -1,6 +1,10 @@
 # Deployment runbook
 
-This is a preparation guide. No resources have been provisioned.
+## Free demo with Render Blueprint
+
+Use a dedicated Atlas database named **cineora_demo**. Grant a separate application user readWrite on that database alone. In Render, create a Blueprint from this repository's main branch and enter the SRV connection string ending in /cineora_demo before any query string as MONGODB_URI. Keep credentials in the dashboard. Allow the service's outbound IP ranges in Atlas and redeploy if the first connection timed out.
+
+The Blueprint sets CINEORA_DEMO=1. Each startup adds missing movies and seven days of scheduled shows, preserving existing reservations. Restart to extend the schedule before the week ends. No development users or sample purchases are created. Register with fictional details and a unique test password. Payments are simulated. Render supplies the browser origin through RENDER_EXTERNAL_URL. Override CLIENT_URL for a custom domain. Verify the health endpoint, registration, seat selection and a simulated checkout after deployment.
 
 ## Combined service
 

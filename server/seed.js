@@ -83,6 +83,10 @@ async function seed() {
       ),
     );
   }
+  await loadCatalogue(users);
+}
+
+async function loadCatalogue(users) {
   const movies = [];
   for (const [i, title] of titles.entries()) {
     const poster = "/images/" + i + ".svg";
@@ -175,7 +179,7 @@ async function seed() {
             });
           }
         await Show.bulkWrite(bulk);
-        if (city === "Hyderabad" && !a && !b)
+        if (users && city === "Hyderabad" && !a && !b)
           for (const [i, movie] of movies.slice(0, 8).entries()) {
             const user = users[1 + (i % 2)].id;
             if (await Review.exists({ user, movie: movie.id })) continue;
@@ -255,3 +259,7 @@ async function seed() {
   );
 }
 module.exports = seed;
+module.exports.demo = async function demo() {
+  check(Movie.db.name === "cineora_demo", 400, "Use a dedicated cineora_demo database");
+  await loadCatalogue();
+};

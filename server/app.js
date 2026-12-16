@@ -18,7 +18,7 @@ const catalog = require("./catalog"),
 const { protect, admin, limit } = auth;
 const app = express(),
   r = express.Router();
-const origin = process.env.CLIENT_URL || "http://localhost:5173";
+const origin = process.env.CLIENT_URL || process.env.RENDER_EXTERNAL_URL || "http://localhost:5173";
 if (process.env.TRUST_PROXY === "1") app.set("trust proxy", 1);
 app.use(
   require("helmet")({

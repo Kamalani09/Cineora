@@ -73,6 +73,14 @@ async function start() {
   )
     await require("./seed")();
   if (["seed", "reset"].includes(mode)) return close();
+  if (env.CINEORA_DEMO === "1" && env.NODE_ENV === "production") {
+    try {
+      await require("./seed").demo();
+    } catch (error) {
+      await close();
+      throw error;
+    }
+  }
   const timer = setInterval(
     () =>
       require("./orders")
