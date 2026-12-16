@@ -1,10 +1,18 @@
 # CINEORA
-live : https://cineora-qheb.onrender.com/
+[Open Cineora](https://cineora-qheb.onrender.com/)
 **Your next big-screen experience starts here.**
 
 A full-stack cinema booking and theatre management demonstration for the Frigga Cloud Labs internship assessment. All titles, venues, schedules and payments are illustrative. No payment credentials are collected.
 
 ![Cineora home](docs/screenshots/home.png)
+
+## Try the live demo
+
+[Service health](https://cineora-qheb.onrender.com/api/v1/health)
+
+Register with fictional details and a unique test password. Choose Mumbai, open a movie, select a future show and pick an available seat. Continue to checkout, simulate a successful payment and download the PDF ticket. Cancel the booking from your ticket page to release the seat.
+
+The hosted demo has customer registration only. Use the local setup below to explore the administrator dashboard.
 
 ## The problem
 

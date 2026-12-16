@@ -36,3 +36,9 @@ The npm resolver initially failed while constructing the test dependency tree. I
 ## Coverage boundaries
 
 The tests do not establish production security or capacity. No coverage percentage was measured. Cloud deployments, external MongoDB, Ubuntu, printing to a physical device, exhaustive timezone boundaries, every admin mutation, every rate limiter and full assistive technology support remain unverified.
+
+## Hosted customer workflow on 16 December 2026
+
+A Playwright run against [Render](https://cineora-qheb.onrender.com/) registered a fictional customer, logged out and signed in again. It reserved C4 in Mumbai, refreshed checkout with the hold active, confirmed a simulated payment and downloaded a one-page ticket. The PDF contained CONFIRMED, C4, INR and the matching booking ID. Cancellation succeeded and the page displayed Cancelled.
+
+An earlier reservation attempt for A1 returned HTTP 502. The cause remains unconfirmed. The successful run used a fresh customer and a different seat. The hosted check covered the customer journey only.
